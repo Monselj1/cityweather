@@ -98,10 +98,12 @@ document.addEventListener('DOMContentLoaded', function () {
      *
      * @param {string} condition   OpenWeather condition.
      * @param {string} description Weather description.
+     * @param {string} iconCode    OpenWeather day/night icon code.
      * @return {string}
      */
     
-function getWeatherIcon(condition, description) {
+function getWeatherIcon(condition, description, iconCode) {
+    const isNight = typeof iconCode === 'string' && /^\d{2}n$/i.test(iconCode);
     const weatherCondition = (
         typeof condition === 'string' ? condition : ''
     ).toLowerCase();
@@ -111,12 +113,12 @@ function getWeatherIcon(condition, description) {
     ).toLowerCase();
 
     if (weatherCondition === 'clear') {
-        return 'sunny.svg';
+        return isNight ? 'clear-night.svg' : 'sunny.svg';
     }
 
     if (weatherCondition === 'clouds') {
         if (weatherDescription.includes('few clouds')) {
-            return 'partly-cloudy.svg';
+            return isNight ? 'partly-cloudy-night.svg' : 'partly-cloudy.svg';
         }
 
         return 'cloudy.svg';
@@ -280,7 +282,7 @@ function getWeatherIcon(condition, description) {
 
         weatherIcon.className = 'climnexa-weather-icon';
         weatherIcon.src = String(climnexaWeather.iconBaseUrl || '') +
-            getWeatherIcon(weather.condition, weather.description);
+            getWeatherIcon(weather.condition, weather.description, weather.icon);
 
         weatherIcon.alt = typeof weather.description === 'string'
             ? weather.description

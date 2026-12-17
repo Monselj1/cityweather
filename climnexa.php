@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Climnexa - Weather Information
- * Description: Display current weather for cities worldwide using the OpenWeather API.
- * Version: 1.0.0
+ * Description: Search for any city using a simple form and display its current weather on your website with data powered by the OpenWeather API.
+ * Version: 1.0.1
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Author: Monselj1
@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'CLIMNEXA_VERSION', '1.0.0' );
+define( 'CLIMNEXA_VERSION', '1.0.1' );
 define( 'CLIMNEXA_FILE', __FILE__ );
 define( 'CLIMNEXA_PATH', plugin_dir_path( __FILE__ ) );
 define( 'CLIMNEXA_URL', plugin_dir_url( __FILE__ ) );

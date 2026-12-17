@@ -2,21 +2,23 @@
 Contributors: Monselj1
 Tags: weather, weather-widget, openweather, current-weather
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
+Donate link: https://www.paypal.com/paypalme/monselj1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Display current weather for cities worldwide using the OpenWeather API.
+Search for any city using a simple form and display its current weather on your website with data powered by the OpenWeather API.
 
 == Description ==
 
-Display current weather conditions for cities worldwide on your WordPress site using data from the OpenWeather API.
+Search for current weather conditions in cities worldwide directly from your WordPress site using a simple search form powered by the OpenWeather API.
 
 Features:
+* Search for weather by city and country.
 * Current temperature with Celsius and Fahrenheit selection.
-* Weather condition with custom weather icons.
+* Weather condition with custom day and night weather icons.
 * Feels-like temperature.
 * Local time for the searched city.
 * Humidity, wind speed, wind direction, and atmospheric pressure.
@@ -87,5 +89,16 @@ https://openweather.co.uk/privacy-policy
 
 == Changelog ==
 
+= 1.0.1 =
+* Added two custom nighttime SVG weather icons.
+* Updated icon selection to support day and night conditions using the OpenWeather icon code.
+* Retained the existing SVG icons for all other weather conditions.
+
 = 1.0.0 =
 * Initial public release.
+
+== Screenshots ==
+
+1. Search form for finding weather information by city and country (2 letters).
+2. Detailed weather information including humidity, wind and atmospheric pressure.
+3. Search for Climnexa in Settings to add your OpenWeather API key.
